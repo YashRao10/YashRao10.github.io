@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-01T12:04:57Z",
+  "updated_at": "2026-12-02T11:13:14Z",
   "quotes": [
     {
       "symbol": "SPY",
-      "price": 732.92,
-      "change_pct": -0.12
+      "price": 739.05,
+      "change_pct": 0.02
     },
     {
       "symbol": "XLK",
-      "price": 161.85,
-      "change_pct": -0.19
-    },
-    {
-      "symbol": "XLF",
-      "price": 56.87,
-      "change_pct": -0.08
-    },
-    {
-      "symbol": "XLV",
-      "price": 183.3,
-      "change_pct": -0.11
-    },
-    {
-      "symbol": "XLE",
-      "price": 62.22,
-      "change_pct": 0.29
-    },
-    {
-      "symbol": "XLI",
-      "price": 166.95,
-      "change_pct": -0.26
-    },
-    {
-      "symbol": "XLY",
-      "price": 120.29,
-      "change_pct": 0.04
-    },
-    {
-      "symbol": "XLP",
-      "price": 91.21,
-      "change_pct": 0.01
-    },
-    {
-      "symbol": "XLU",
-      "price": 43.56,
-      "change_pct": -0.04
-    },
-    {
-      "symbol": "XLB",
-      "price": 51.84,
-      "change_pct": 0.0
-    },
-    {
-      "symbol": "XLRE",
-      "price": 43.69,
-      "change_pct": 0.07
-    },
-    {
-      "symbol": "XLC",
-      "price": 109.26,
-      "change_pct": -0.38
-    },
-    {
-      "symbol": "GOOGL",
-      "price": 295.16,
+      "price": 165.54,
       "change_pct": 0.16
     },
     {
+      "symbol": "XLF",
+      "price": 56.84,
+      "change_pct": 0.09
+    },
+    {
+      "symbol": "XLV",
+      "price": 180.79,
+      "change_pct": -0.28
+    },
+    {
+      "symbol": "XLE",
+      "price": 63.09,
+      "change_pct": -0.29
+    },
+    {
+      "symbol": "XLI",
+      "price": 170.02,
+      "change_pct": 1.57
+    },
+    {
+      "symbol": "XLY",
+      "price": 121.41,
+      "change_pct": 0.17
+    },
+    {
+      "symbol": "XLP",
+      "price": 90.52,
+      "change_pct": -0.1
+    },
+    {
+      "symbol": "XLU",
+      "price": 43.89,
+      "change_pct": -0.09
+    },
+    {
+      "symbol": "XLB",
+      "price": 51.7,
+      "change_pct": 0.15
+    },
+    {
+      "symbol": "XLRE",
+      "price": 43.56,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "XLC",
+      "price": 110.89,
+      "change_pct": 0.06
+    },
+    {
+      "symbol": "GOOGL",
+      "price": 299.98,
+      "change_pct": 0.75
+    },
+    {
       "symbol": "TSLA",
-      "price": 413.73,
-      "change_pct": 0.4
+      "price": 424.46,
+      "change_pct": 0.32
     },
     {
       "symbol": "BE",
-      "price": 192.42,
-      "change_pct": -7.4
+      "price": 227.22,
+      "change_pct": 0.98
     }
   ]
 }
