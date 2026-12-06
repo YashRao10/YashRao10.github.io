@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:32:05Z",
+  "updated_at": "2026-12-06T23:10:58Z",
   "quotes": [
     {
       "symbol": "SPY",
@@ -19,7 +19,7 @@
     {
       "symbol": "XLV",
       "price": 185.38,
-      "change_pct": 1.55
+      "change_pct": 1.57
     },
     {
       "symbol": "XLE",
