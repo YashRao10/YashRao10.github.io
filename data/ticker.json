@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-17T18:17:38Z",
+  "updated_at": "2026-12-17T22:24:29Z",
   "quotes": [
     {
       "symbol": "SPY",
-      "price": 717.26,
-      "change_pct": 2.8
+      "price": 719.14,
+      "change_pct": 3.07
     },
     {
       "symbol": "XLK",
-      "price": 164.64,
-      "change_pct": 4.8
+      "price": 165.48,
+      "change_pct": 5.33
     },
     {
       "symbol": "XLF",
-      "price": 54.15,
-      "change_pct": 1.79
+      "price": 54.25,
+      "change_pct": 1.96
     },
     {
       "symbol": "XLV",
-      "price": 177.66,
-      "change_pct": 0.91
+      "price": 177.8,
+      "change_pct": 0.99
     },
     {
       "symbol": "XLE",
-      "price": 58.6,
-      "change_pct": 2.51
+      "price": 58.69,
+      "change_pct": 2.68
     },
     {
       "symbol": "XLI",
-      "price": 163.41,
-      "change_pct": 1.8
+      "price": 163.64,
+      "change_pct": 1.94
     },
     {
       "symbol": "XLY",
-      "price": 115.29,
-      "change_pct": 1.73
+      "price": 115.36,
+      "change_pct": 1.79
     },
     {
       "symbol": "XLP",
-      "price": 87.86,
-      "change_pct": 0.26
+      "price": 88.02,
+      "change_pct": 0.43
     },
     {
       "symbol": "XLU",
-      "price": 42.47,
-      "change_pct": 1.35
+      "price": 42.72,
+      "change_pct": 1.96
     },
     {
       "symbol": "XLB",
-      "price": 48.38,
-      "change_pct": 1.31
+      "price": 48.47,
+      "change_pct": 1.48
     },
     {
       "symbol": "XLRE",
-      "price": 44.14,
-      "change_pct": 1.2
+      "price": 44.21,
+      "change_pct": 1.35
     },
     {
       "symbol": "XLC",
@@ -63,18 +63,18 @@
     },
     {
       "symbol": "GOOGL",
-      "price": 278.48,
-      "change_pct": 4.28
+      "price": 279.92,
+      "change_pct": 4.82
     },
     {
       "symbol": "TSLA",
-      "price": 376.93,
-      "change_pct": 3.14
+      "price": 376.03,
+      "change_pct": 2.9
     },
     {
       "symbol": "BE",
-      "price": 213.21,
-      "change_pct": 10.07
+      "price": 212.21,
+      "change_pct": 9.55
     }
   ]
 }
