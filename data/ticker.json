@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-18T07:58:45Z",
+  "updated_at": "2026-12-18T14:54:56Z",
   "quotes": [
     {
       "symbol": "SPY",
-      "price": 719.14,
-      "change_pct": 3.07
+      "price": 718.8,
+      "change_pct": 0.48
     },
     {
       "symbol": "XLK",
-      "price": 165.48,
-      "change_pct": 5.33
+      "price": 165.34,
+      "change_pct": 1.43
     },
     {
       "symbol": "XLF",
-      "price": 54.25,
-      "change_pct": 1.96
+      "price": 54.73,
+      "change_pct": 0.75
     },
     {
       "symbol": "XLV",
-      "price": 177.8,
-      "change_pct": 0.99
+      "price": 176.99,
+      "change_pct": -1.05
     },
     {
       "symbol": "XLE",
-      "price": 58.69,
-      "change_pct": 2.68
+      "price": 59.38,
+      "change_pct": 0.76
     },
     {
       "symbol": "XLI",
-      "price": 163.64,
-      "change_pct": 1.94
+      "price": 164.97,
+      "change_pct": 1.23
     },
     {
       "symbol": "XLY",
-      "price": 115.36,
-      "change_pct": 1.79
+      "price": 116.89,
+      "change_pct": 1.33
     },
     {
       "symbol": "XLP",
-      "price": 88.02,
-      "change_pct": 0.43
+      "price": 88.67,
+      "change_pct": 0.38
     },
     {
       "symbol": "XLU",
-      "price": 42.72,
-      "change_pct": 1.96
+      "price": 42.82,
+      "change_pct": -0.02
     },
     {
       "symbol": "XLB",
-      "price": 48.47,
-      "change_pct": 1.48
+      "price": 48.61,
+      "change_pct": 0.29
     },
     {
       "symbol": "XLRE",
-      "price": 44.21,
-      "change_pct": 1.35
+      "price": 44.45,
+      "change_pct": 0.54
     },
     {
       "symbol": "XLC",
-      "price": 111.12,
-      "change_pct": 2.13
+      "price": 112.63,
+      "change_pct": 1.36
     },
     {
       "symbol": "GOOGL",
-      "price": 279.92,
-      "change_pct": 4.82
+      "price": 277.73,
+      "change_pct": 0.92
     },
     {
       "symbol": "TSLA",
-      "price": 376.03,
-      "change_pct": 2.9
+      "price": 389.62,
+      "change_pct": 4.25
     },
     {
       "symbol": "BE",
-      "price": 212.21,
-      "change_pct": 9.55
+      "price": 213.35,
+      "change_pct": 4.07
     }
   ]
 }
