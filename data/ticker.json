@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-29T12:15:07Z",
+  "updated_at": "2026-12-29T20:22:10Z",
   "quotes": [
     {
       "symbol": "SPY",
-      "price": 738.58,
-      "change_pct": 0.04
+      "price": 736.26,
+      "change_pct": -0.3
     },
     {
       "symbol": "XLK",
-      "price": 167.34,
-      "change_pct": -0.01
+      "price": 166.26,
+      "change_pct": -0.71
     },
     {
       "symbol": "XLF",
-      "price": 55.98,
-      "change_pct": 0.02
+      "price": 55.99,
+      "change_pct": 0.05
     },
     {
       "symbol": "XLV",
-      "price": 181.35,
-      "change_pct": -0.09
-    },
-    {
-      "symbol": "XLE",
-      "price": 62.3,
-      "change_pct": -0.11
-    },
-    {
-      "symbol": "XLI",
-      "price": 169.66,
-      "change_pct": -0.13
-    },
-    {
-      "symbol": "XLY",
-      "price": 118.51,
-      "change_pct": -0.24
-    },
-    {
-      "symbol": "XLP",
-      "price": 89.29,
-      "change_pct": -0.17
-    },
-    {
-      "symbol": "XLU",
-      "price": 43.63,
-      "change_pct": 0.07
-    },
-    {
-      "symbol": "XLB",
-      "price": 49.87,
+      "price": 181.97,
       "change_pct": 0.16
     },
     {
+      "symbol": "XLE",
+      "price": 63.1,
+      "change_pct": 1.32
+    },
+    {
+      "symbol": "XLI",
+      "price": 169.1,
+      "change_pct": -0.53
+    },
+    {
+      "symbol": "XLY",
+      "price": 118.33,
+      "change_pct": 0.18
+    },
+    {
+      "symbol": "XLP",
+      "price": 89.11,
+      "change_pct": -0.27
+    },
+    {
+      "symbol": "XLU",
+      "price": 43.56,
+      "change_pct": -0.25
+    },
+    {
+      "symbol": "XLB",
+      "price": 49.96,
+      "change_pct": 0.18
+    },
+    {
       "symbol": "XLRE",
-      "price": 45.18,
-      "change_pct": -0.07
+      "price": 44.87,
+      "change_pct": -0.69
     },
     {
       "symbol": "XLC",
-      "price": 117.0,
-      "change_pct": 0.0
+      "price": 115.97,
+      "change_pct": -0.88
     },
     {
       "symbol": "GOOGL",
-      "price": 290.16,
-      "change_pct": 0.01
+      "price": 285.87,
+      "change_pct": -1.47
     },
     {
       "symbol": "TSLA",
-      "price": 385.83,
-      "change_pct": 0.17
+      "price": 384.12,
+      "change_pct": -0.17
     },
     {
       "symbol": "BE",
-      "price": 214.14,
-      "change_pct": -0.27
+      "price": 209.82,
+      "change_pct": -1.85
     }
   ]
 }
