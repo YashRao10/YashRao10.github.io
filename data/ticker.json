@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-29T03:33:52Z",
+  "updated_at": "2026-12-29T12:15:07Z",
   "quotes": [
     {
       "symbol": "SPY",
       "price": 738.58,
-      "change_pct": -0.17
+      "change_pct": 0.04
     },
     {
       "symbol": "XLK",
       "price": 167.34,
-      "change_pct": 0.11
+      "change_pct": -0.01
     },
     {
       "symbol": "XLF",
       "price": 55.98,
-      "change_pct": -0.43
+      "change_pct": 0.02
     },
     {
       "symbol": "XLV",
       "price": 181.35,
-      "change_pct": -0.29
+      "change_pct": -0.09
     },
     {
       "symbol": "XLE",
       "price": 62.3,
-      "change_pct": 0.35
+      "change_pct": -0.11
     },
     {
       "symbol": "XLI",
       "price": 169.66,
-      "change_pct": 0.05
+      "change_pct": -0.13
     },
     {
       "symbol": "XLY",
@@ -39,17 +39,17 @@
     {
       "symbol": "XLP",
       "price": 89.29,
-      "change_pct": 0.2
+      "change_pct": -0.17
     },
     {
       "symbol": "XLU",
       "price": 43.63,
-      "change_pct": -0.1
+      "change_pct": 0.07
     },
     {
       "symbol": "XLB",
       "price": 49.87,
-      "change_pct": 0.28
+      "change_pct": 0.16
     },
     {
       "symbol": "XLRE",
@@ -59,22 +59,22 @@
     {
       "symbol": "XLC",
       "price": 117.0,
-      "change_pct": -0.59
+      "change_pct": 0.0
     },
     {
       "symbol": "GOOGL",
       "price": 290.16,
-      "change_pct": -0.54
+      "change_pct": 0.01
     },
     {
       "symbol": "TSLA",
       "price": 385.83,
-      "change_pct": -1.61
+      "change_pct": 0.17
     },
     {
       "symbol": "BE",
       "price": 214.14,
-      "change_pct": 1.01
+      "change_pct": -0.27
     }
   ]
 }
