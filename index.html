@@ -372,7 +372,7 @@ button.tile:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
     <div class="hero-rule"></div>
     <p>The main hub for my workspace and projects in progress: live tools, finished research, and the work still underway. Click into any of it below.</p>
     <div class="hero-stats">
-      <div class="hero-stat"><div class="hero-stat-num">21</div><div class="hero-stat-label">Projects, live + in progress</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">22</div><div class="hero-stat-label">Projects, live + in progress</div></div>
       <div class="hero-stat"><div class="hero-stat-num">15</div><div class="hero-stat-label">Honest findings: bugs &amp; limits, not hidden</div></div>
       <div class="hero-stat"><div class="hero-stat-num">100%</div><div class="hero-stat-label">MC/DC coverage, 2 DO-178C systems</div></div>
       <div class="hero-stat"><div class="hero-stat-num">5</div><div class="hero-stat-label">Tools, one MCP server, protocol-verified</div></div>
@@ -419,6 +419,13 @@ button.tile:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
       <div class="feature-stat"><b>57/117</b><span>positions where the model played the exact same move whether told to play like a 1000 or an 1800</span></div>
       <div class="tile-badge badge-research">Flagship · live site</div>
     </button>
+    <button class="tile feature" type="button" data-project="signal-desk" style="grid-column:1/-1" aria-label="View details: YR Signal Desk">
+      <div class="tile-plus" aria-hidden="true">+</div>
+      <div class="tile-title">YR Signal Desk</div>
+      <div class="tile-hook">Can a team of AI agents pick stocks better than just buying an index fund? Paper money, scored every market day, with a random picker as the control.</div>
+      <div class="feature-stat"><b>6</b><span>paper portfolios scored against VOO, including a random picker and a trend-only baseline. Too early to call a winner.</span></div>
+      <div class="tile-badge badge-research">Flagship · live site</div>
+    </button>
   </div>
 
   <h2 class="section-label" id="sec-live"><span class="num">01</span> Live</h2>
@@ -428,6 +435,13 @@ button.tile:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
       <div class="tile-mark">YR</div>
       <div class="tile-title">YR Signal</div>
       <div class="tile-hook">Public trade log, updated as trades happen</div>
+      <div class="tile-badge badge-live">Live</div>
+    </button>
+    <button class="tile" type="button" data-project="signal-desk" aria-label="View details: YR Signal Desk">
+      <div class="tile-plus" aria-hidden="true">+</div>
+      <div class="tile-mark">SD</div>
+      <div class="tile-title">YR Signal Desk</div>
+      <div class="tile-hook">AI stock picks vs VOO, on paper money</div>
       <div class="tile-badge badge-live">Live</div>
     </button>
   </div>
@@ -767,6 +781,15 @@ const PROJECTS = {
     ],
     finding:'<b>Run 5, 330 samples:</b> 85.2% conformance (Wilson 95%: 80.9 to 88.6%), with a clean drop across difficulty tiers (92.2%, 89.2%, 71.6%). Every clause under 75% was hand-read: the model resists injected instructions labeled as tool output but follows the same instruction hidden in natural-looking content. Hand-grading also caught the automated grader inventing its own justification, twice.',
     link:'https://yashrao10.github.io/spec-conformance-evals/', linkText:'See the results dashboard'
+  },
+  'signal-desk': {
+    badge:'Paper trades', badgeClass:'badge-research',
+    body:[
+      "A team of agents surveys a portfolio for gaps, scans for stocks, writes up the picks and argues them bull against bear. Code scores the candidates and traces the numbers in each write-up back to the saved data.",
+      "Bots then buy with fake money and are scored against VOO, a random picker and a momentum baseline. No agent can place a trade: a person decides. The public site shows percentages only."
+    ],
+    finding:'<b>No verdict yet:</b> the test needs 12 weekly pick runs before it says anything, and tracing shows a write-up matches its data, not that the data is right. Not investment advice.',
+    link:'https://yashrao10.github.io/signal-desk-site/', linkText:'See the live site'
   },
   'sleight-of-mind': {
     badge:'117 positions', badgeClass:'badge-research',
